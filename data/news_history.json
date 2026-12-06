@@ -4204,6 +4204,23 @@
         "expect"
       ],
       "recorded_at": "2026-12-06T19:50:21.556587+00:00"
+    },
+    {
+      "title": "China’s Moore Threads Delivers 20,000 GPUs for AI Cluster",
+      "source": "",
+      "category": "tech_power",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPR05aNWtjNGYxSFRCX2JCTm1GaGlGNTNsenFtSFNvLW1yVE5sQVpCUDFHX1JhSUFUME9vMFczYmxkamxmUVE3ZzlPWDR1NV9fZGl5dlA2QUZ0bjlkZnFLLVJTMzd2YkJ5QzhyaHY2aDBNOGd5UF9EX1lYc3lzbDZVWG1XQ0hnSUFHN0ptOTI4MTB4NFJsT3NFaVpVODRDWUpfRU9YMGJsX2I3N0JN?oc=5",
+      "entities": [
+        "china"
+      ],
+      "key_terms": [
+        "deliver",
+        "thread",
+        "moore",
+        "cluster",
+        "gpu"
+      ],
+      "recorded_at": "2026-12-06T23:51:53.885234+00:00"
     }
   ]
 }
