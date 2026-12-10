@@ -4451,6 +4451,30 @@
         "bill"
       ],
       "recorded_at": "2026-12-10T02:01:08.714602+00:00"
+    },
+    {
+      "title": "Federal Reserve raises interest rates by a quarter point despite pressure from Trump for cuts",
+      "source": "",
+      "category": "economy",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOQkEzV2hPSGdoTW8wcm81QVB0ejBBMmsya21FQ2lfQXBYZ3RMZ2xSbWdCQjVlNFNYRGZLbzVRVEdIMnVaU05zNUpKcnd0ZFdiSkg1dkhHVGttdXl3TUkxYmM0ZWFIc2FncjhRLUxrN0RFMEQ0S2YzYVBQbnJmQWxZRWczdFFVcGtJT0hn?oc=5",
+      "entities": [
+        "federal reserve",
+        "fed",
+        "trump"
+      ],
+      "key_terms": [
+        "federal",
+        "interest",
+        "reserve",
+        "despite",
+        "cut",
+        "rat",
+        "pressure",
+        "quarter",
+        "point",
+        "rais"
+      ],
+      "recorded_at": "2026-12-10T07:19:39.381863+00:00"
     }
   ]
 }
