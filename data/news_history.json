@@ -4677,6 +4677,27 @@
         "postpon"
       ],
       "recorded_at": "2026-12-12T21:31:39.876793+00:00"
+    },
+    {
+      "title": "Iran-backed Houthis claim attacks on Jeddah port, Saudi oil pipeline",
+      "source": "",
+      "category": "geopolitics",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9BTVNfVVFESncxMkpOeDBPR1FBdUF6TE5YMEhBaDhlSWxwajh0eklJWXk5aUh2RWQ5VS1NYUUwMDhJalYwSmxwNmM2dWRhSmNZdkE?oc=5",
+      "entities": [
+        "iran"
+      ],
+      "key_terms": [
+        "pipeline",
+        "jeddah",
+        "attack",
+        "back",
+        "claim",
+        "saudi",
+        "oil",
+        "port",
+        "houthi"
+      ],
+      "recorded_at": "2026-12-13T03:37:24.750867+00:00"
     }
   ]
 }
