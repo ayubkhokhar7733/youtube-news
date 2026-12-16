@@ -4973,6 +4973,23 @@
         "most"
       ],
       "recorded_at": "2026-12-16T08:20:31.585944+00:00"
+    },
+    {
+      "title": "Pentagon Asks Congress for $50 Billion to Power Military AI",
+      "source": "",
+      "category": "tech_power",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPeWo0bnF4NFIyMG9LVFpCUzNTbXFUTTBiQ3M2dDdISGVOaU9vZ1BPYi1pXzRsRk8tZjZWclg1QV9TWFVrS1pYTEgtZHBtcTBlQkwwQXcxUGQzaFF3eThPSGFsM0U5QzZ3TDZOdTVFYWVpQ0lfREdHb0ZqbXFNWmJSNlhCOGI?oc=5",
+      "entities": [
+        "congress",
+        "pentagon"
+      ],
+      "key_terms": [
+        "power",
+        "military",
+        "billion",
+        "ask"
+      ],
+      "recorded_at": "2026-12-16T11:38:56.300078+00:00"
     }
   ]
 }
