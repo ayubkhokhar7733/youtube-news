@@ -4938,6 +4938,25 @@
         "gender"
       ],
       "recorded_at": "2026-12-16T01:53:36.053721+00:00"
+    },
+    {
+      "title": "White House reportedly preparing to slow Democratic investigations",
+      "source": "",
+      "category": "power",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPdHJXcTlTQjlQalhGNWpNNGZQU05WYlU0Q0ZHTkVhMlBmUWRHTmkwRjMyZ3pkang0YTJXMjNjc3BoeWFuOGY2VmNzbS10UTFpTUVDUnIxa2NOWmNoNER6QXN0LVJxU01kSUp1T291TXRrZG5lREJyVHlkb1RpMDQ0bUFlaVc2MG1jemFVNlNUU2dzMzQzYlFqTmdkQTBkbk4xV1JxcHVKUWdkcDc0V2V2blJRQWJPZmNBLS1tRDlWM0tFT28?oc=5",
+      "entities": [
+        "house",
+        "white house"
+      ],
+      "key_terms": [
+        "white",
+        "investigation",
+        "reportedly",
+        "slow",
+        "prepar",
+        "democratic"
+      ],
+      "recorded_at": "2026-12-16T05:27:25.382345+00:00"
     }
   ]
 }
