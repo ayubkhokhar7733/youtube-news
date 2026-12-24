@@ -5641,6 +5641,28 @@
         "dron"
       ],
       "recorded_at": "2026-12-24T13:11:07.960655+00:00"
+    },
+    {
+      "title": "U.S. President Donald Trump signs an executive order in the Oval Office at the White House",
+      "source": "",
+      "category": "power",
+      "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPZzR0T1pvdXVTNnZ2YzZVZUxReU9PeWVvY3A4bTRBaEhNRU5PNDZieEJSd1FwcVpBSzdpZVNtQVJYemp4eC15NEVLdkszLUFFWjZxOWpVY1lMaFQ3bnpkN2JWQXBfU1ZnSTVLWW5oRURiQjhKQmc5c2R2WEFMTHFnMVRjcEhmeFRPQmo0Y1RseVlQMEtaY3RHTkRuTzQ0OUQ2UTJNRjdpZXpoR2V3NGlOT1BrZVF2OERjLTRWaS1ZeWcyVS10U2RTR1M5ZEtyOXNPamxMVkxxYnREX0ExakJDYm42VnNFSnJGOXk1MjRnWHZ5cjdHYVVvMm1GaXJoQXhib1dCTDlR?oc=5",
+      "entities": [
+        "white house",
+        "trump",
+        "house"
+      ],
+      "key_terms": [
+        "sign",
+        "executive",
+        "order",
+        "donald",
+        "oval",
+        "white",
+        "office",
+        "president"
+      ],
+      "recorded_at": "2026-12-24T18:14:53.343047+00:00"
     }
   ]
 }
