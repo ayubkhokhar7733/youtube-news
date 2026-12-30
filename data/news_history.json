@@ -6140,6 +6140,27 @@
         "homelessnes"
       ],
       "recorded_at": "2026-12-30T13:38:06.109354+00:00"
+    },
+    {
+      "title": "Elon Musk says Tesla signed a 'long-term' agreement with Anthropic after a brief dispute",
+      "source": "",
+      "category": "tech_power",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQekFZOGpTVlFYaUx2VDJ2QVJIclRrLUEtM1h3bGlsUFdULTRpXzVvaThDUGYzZFVZaGpTeWFXb081cjA2SWRtTXNCTjJkRGZ6a3dzeU5kV0h0ZlpjNjdGaDBHUVlfaklfVHVLaFI5X19DUFFyeENGWDAzSGpyeGkzLWd5S2FsQVZJWExEck1YeDlkZ1owYnd6YXY3dUlBcDVxaFppMVV2SQ?oc=5",
+      "entities": [
+        "musk"
+      ],
+      "key_terms": [
+        "elon",
+        "sign",
+        "agreement",
+        "dispute",
+        "term",
+        "long",
+        "brief",
+        "anthropic",
+        "tesla"
+      ],
+      "recorded_at": "2026-12-30T19:02:19.232106+00:00"
     }
   ]
 }
