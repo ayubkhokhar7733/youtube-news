@@ -6265,6 +6265,25 @@
         "signal"
       ],
       "recorded_at": "2026-12-31T23:05:23.016338+00:00"
+    },
+    {
+      "title": "Pentagon AI office signed a SpaceX no-bid deal worth up to $2.84 billion",
+      "source": "",
+      "category": "tech_power",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPS252OUUwT3hvRW1WRnVBaHBla0JEZDdVQnJ5TWdqa1VwVzlPNVlOaGMxQ3IzaUpDRjBZbHhVR0xqclRYREJVNzl4X2pWaGlZMDRMWXp2TVpEdmpLZ1dRcGFPcmc5cXhUSmhHWUgyRjhPNkJER3FOeHAxVW80S1kzb015Qk9jYlpXQXh0VTFyamN3a2c1NHc?oc=5",
+      "entities": [
+        "pentagon"
+      ],
+      "key_terms": [
+        "deal",
+        "worth",
+        "sign",
+        "spacex",
+        "bid",
+        "billion",
+        "office"
+      ],
+      "recorded_at": "2027-01-01T06:24:26.043557+00:00"
     }
   ]
 }
