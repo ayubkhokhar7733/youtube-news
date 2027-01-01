@@ -6304,6 +6304,27 @@
         "thing"
       ],
       "recorded_at": "2027-01-01T14:28:12.105464+00:00"
+    },
+    {
+      "title": "Trump imposes 15% copper tariffs, sending global prices higher and threatening supply",
+      "source": "",
+      "category": "economy",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeWI2VzFDVGE5R214cEs0MGpwOGVzb1VtbE40aFF0U2kybmJHU3lyRFYyLUpXVnlEU0sxR1VXQ3ppMGJKWGduLVYxeXUzbHl0a1NzcFZVR0ZReXJZVWFTajRRVFp6TmFBZFdWS1MzSnpRQVlQNWM0eWd2LWdaMjh0ZFplRXNZRmVEY1ZvbVVUNHg0UmZ2T1N6MGloV1hVeTRSXzMtck0xV1Y4aFY1MWVDajZKSXdCRGx4QktQR3dlaDVjamlh?oc=5",
+      "entities": [
+        "trump"
+      ],
+      "key_terms": [
+        "pric",
+        "copper",
+        "global",
+        "threaten",
+        "higher",
+        "send",
+        "impos",
+        "supply",
+        "tariff"
+      ],
+      "recorded_at": "2027-01-01T19:24:09.851693+00:00"
     }
   ]
 }
